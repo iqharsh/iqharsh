@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me:-
 I'm currently a student <br>I'm looking to collaborate on ui/ux<br>I'm currently learning react
 
 
